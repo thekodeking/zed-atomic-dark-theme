@@ -26,6 +26,36 @@ multiple syntax flavors designed for deep blacks and vibrant, readable code.
 | **Atomic Dark Material**   | Material Theme          | Vibrant purple, cyan, and orange palette |
 | **Atomic Dark Afterglow**  | Afterglow (idlefingers) | Warm golden, orange, and green palette   |
 
+## Screenshots
+
+### Atomic Dark
+
+<details>
+<summary>Show Screenshot</summary>
+<img src="screenshots/atomic-dark.png" alt="Atomic Dark">
+</details>
+
+### Atomic Dark Catppuccin
+
+<details>
+<summary>Show Screenshot</summary>
+<img src="screenshots/atomic-dark-catppuccin.png" alt="Atomic Dark Catppuccin">
+</details>
+
+### Atomic Dark Material
+
+<details>
+<summary>Show Screenshot</summary>
+<img src="screenshots/atomic-dark-material.png" alt="Atomic Dark Material">
+</details>
+
+### Atomic Dark Afterglow
+
+<details>
+<summary>Show Screenshot</summary>
+<img src="screenshots/atomic-dark-afterglow.png" alt="Atomic Dark Afterglow">
+</details>
+
 ## Installation
 
 1. Open **Zed**.
