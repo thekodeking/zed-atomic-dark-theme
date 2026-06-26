@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Zed Version](https://img.shields.io/badge/Zed-Compatible-blue)](https://zed.dev/)
 
-The darkest take on your favorite themes: Atom, Catppuccin, Material, and Afterglow—re-imagined for
+The darkest take on your favorite themes: Atom, Catppuccin, Material, Afterglow, Rosé Pine, and Vague—re-imagined for
 OLED screens with enhanced contrast.
 
 Atomic Dark is an OLED-optimized theme family for the [Zed editor](https://zed.dev/), featuring
@@ -25,6 +25,8 @@ multiple syntax flavors designed for deep blacks and vibrant, readable code.
 | **Atomic Dark Catppuccin** | Catppuccin Mocha        | Pastel purple, blue, and teal palette    |
 | **Atomic Dark Material**   | Material Theme          | Vibrant purple, cyan, and orange palette |
 | **Atomic Dark Afterglow**  | Afterglow (idlefingers) | Warm golden, orange, and green palette   |
+| **Atomic Dark Rosé Pine**  | Rosé Pine               | Soothing, pastel syntax palette          |
+| **Atomic Dark Vague**      | vague.nvim              | Low-contrast, pastel variant             |
 
 ## Screenshots
 
@@ -54,6 +56,20 @@ multiple syntax flavors designed for deep blacks and vibrant, readable code.
 <details>
 <summary>Show Screenshot</summary>
 <img src="screenshots/atomic-dark-afterglow.png" alt="Atomic Dark Afterglow">
+</details>
+
+### Atomic Dark Rosé Pine
+
+<details>
+<summary>Show Screenshot</summary>
+<img src="screenshots/atomic-dark-rose-pine.png" alt="Atomic Dark Rosé Pine">
+</details>
+
+### Atomic Dark Vague
+
+<details>
+<summary>Show Screenshot</summary>
+<img src="screenshots/atomic-dark-vague.png" alt="Atomic Dark Vague">
 </details>
 
 ## Installation
