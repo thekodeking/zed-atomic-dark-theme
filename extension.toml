@@ -1,7 +1,7 @@
 id = "atomic-dark-theme"
 name = "Atomic Dark"
-version = "0.0.1"
+version = "0.1.0"
 schema_version = 1
 authors = ["thekodeking"]
-description = "The darkest take on your favorite themes Atom, Catppuccin, Material, and Afterglow, re-imagined for OLED screens with better contrast."
-repository = "https://github.com/thekodeking/zed-atomic-dark-theme"
+description = "The darkest take on your favorite themes Atom, Catppuccin, Material, Afterglow, Rosé Pine, and Vague, re-imagined for OLED screens with WCAG-tested contrast."
+repository = "https://github.com/atomic-dark/zed"
